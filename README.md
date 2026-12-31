@@ -1,6 +1,6 @@
 # Learn Playwright Fundamentals
 
-A starter project for learning browser automation with [Playwright](https://playwright.dev/). It uses the Playwright Test runner and includes an example test in `tests/example.spec.ts`.
+A project for learning browser automation with [Playwright](https://playwright.dev/). It uses the Playwright Test runner and organizes examples by topic under `tests/`.
 
 ## Prerequisites
 
@@ -55,6 +55,19 @@ Review the generated code, then save the test in the `tests/` directory (for exa
 ## Project structure
 
 ```text
-playwright.config.ts   Playwright Test configuration and browser projects
-tests/                 Browser tests
+playwright.config.ts        Playwright Test configuration and browser projects
+tests/
+  Basic_01/                 Introductory tests and browser-context examples
+  Advanced_Framework/       Advanced framework topics, including API, CI/CD,
+                            Cucumber BDD, and AI agent examples
+  Locator_Commands/         Locator examples
+  Misc_AI_Concept/          Playwright AI, CLI, MCP, skills, and migration topics
+  Session_Storage/          Session storage examples
+  Test_Annotations/         Test annotation examples
+```
+
+The introductory tests are in `tests/Basic_01/`, including the Playwright getting-started example. Run the full suite with `npx playwright test`, or select a specific test file, for example:
+
+```bash
+npx playwright test tests/Basic_01/example.spec.ts
 ```
